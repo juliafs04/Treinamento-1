@@ -1,0 +1,14 @@
+C:\Projetos\treinamento\bin\Debug\net10.0\treinamento.exe
+C:\Projetos\treinamento\bin\Debug\net10.0\treinamento.deps.json
+C:\Projetos\treinamento\bin\Debug\net10.0\treinamento.runtimeconfig.json
+C:\Projetos\treinamento\bin\Debug\net10.0\treinamento.dll
+C:\Projetos\treinamento\bin\Debug\net10.0\treinamento.pdb
+C:\Projetos\treinamento\obj\Debug\net10.0\treinamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\treinamento\obj\Debug\net10.0\treinamento.AssemblyInfoInputs.cache
+C:\Projetos\treinamento\obj\Debug\net10.0\treinamento.AssemblyInfo.cs
+C:\Projetos\treinamento\obj\Debug\net10.0\treinamento.csproj.CoreCompileInputs.cache
+C:\Projetos\treinamento\obj\Debug\net10.0\treinamento.dll
+C:\Projetos\treinamento\obj\Debug\net10.0\refint\treinamento.dll
+C:\Projetos\treinamento\obj\Debug\net10.0\treinamento.pdb
+C:\Projetos\treinamento\obj\Debug\net10.0\treinamento.genruntimeconfig.cache
+C:\Projetos\treinamento\obj\Debug\net10.0\ref\treinamento.dll
